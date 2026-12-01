@@ -40,7 +40,7 @@
   "peerDependencies": {
     "@termix-ssh/plugin-sdk": "^2.7.1",
     "react": "^19.2.8",
-    "ws": "^8.21.3"
+    "ws": "^8.23.1"
   },
   "termix": {
     "patches": [
@@ -52,7 +52,7 @@
       "@xterm/xterm": "$@xterm/xterm"
     },
     "glob@12": "^14.0.4",
-    "minimatch@10": "^11.0.5"
+    "minimatch@10": "^11.0.9"
   },
   "lint-staged": {
     "*.{ts,tsx,js,jsx,mjs,cjs,json,css,md}": [
