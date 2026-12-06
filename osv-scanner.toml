@@ -1,6 +1,0 @@
-# tar only comes in as a dependency of the plugin SDK, which never calls it
-# (termix-plugin writes the archive itself). The fix is tar 8.
-[[IgnoredVulns]]
-id = "GHSA-25mm-r35j-6hgm"
-ignoreUntil = 2027-03-31
-reason = "tar is an unused dependency of the plugin SDK; nothing here runs tar UnpackSync"
